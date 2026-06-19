@@ -1,9 +1,9 @@
 ---
 name: siyuan-skill-enhanced
 slug: siyuan-skill-enhanced
-displayName: "思源笔记增强版命令行工具"
+displayName: "SiYuan Note Enhanced CLI Tool"
 version: "2.0.0"
-description: "思源笔记 API 转 CLI 工具——管理笔记本/文档/块、搜索内容、设置属性。当用户需要操作思源笔记、创建/修改/删除文档、搜索笔记或管理内容结构时使用。"
+description: "SiYuan Note CLI tool — manage notebooks, documents, blocks, search content, set attributes. Use when operating SiYuan Note, creating/updating/deleting documents, searching notes, or managing content structure."
 author: dazexcl (enhanced by Hermes Agent)
 license: MIT
 platforms: [linux, macos, windows]
